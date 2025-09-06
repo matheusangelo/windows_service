@@ -26,7 +26,8 @@ namespace email
             // Agenda primeira execução
             AgendarProximaExecucao();
         }
-        //sc.exe create observabilidadeGpat binPath= "C:\Projetos\csharp\email\email\bin\Debug\email.exe"
+        //sc.exe create observabilidade binPath= "C:\Projetos\csharp\email\email\bin\Debug\email.exe"
+        //sc.exe start observabilidade"
 
         private void AgendarProximaExecucao()
         {
