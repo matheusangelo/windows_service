@@ -1,0 +1,7 @@
+C:\Projetos\csharp\email\email\obj\Debug\email.csproj.AssemblyReference.cache
+C:\Projetos\csharp\email\email\obj\Debug\email.csproj.CoreCompileInputs.cache
+C:\Projetos\csharp\email\email\bin\Debug\email.exe.config
+C:\Projetos\csharp\email\email\bin\Debug\email.exe
+C:\Projetos\csharp\email\email\bin\Debug\email.pdb
+C:\Projetos\csharp\email\email\obj\Debug\email.exe
+C:\Projetos\csharp\email\email\obj\Debug\email.pdb
